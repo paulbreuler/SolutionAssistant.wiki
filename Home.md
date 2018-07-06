@@ -16,5 +16,5 @@ You can run a production build with the following command.
 
 The app is output to the dist folder in the root of the project. Depending on how you setup the build you can either run the EXE under dist or the one under win-unpacked if you want to quickly test.
 
-**Please note** that a portable build type may take 30+ seconds to load initially.
+**Please note** that a portable build type may take 30+ seconds to load initially you will just see a blank shell.
 
