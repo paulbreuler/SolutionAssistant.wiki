@@ -5,6 +5,8 @@ If you get an error while building for development or production you likely don'
 You can run the development build with the following command.
 
 `npm run electron-dev`
+or
+`yarn electron-dev`
 
 This will start both the react server on localhost:3000 and the electron shell.
 
@@ -12,6 +14,8 @@ This will start both the react server on localhost:3000 and the electron shell.
 You can run a production build with the following command. 
 
 `npm run electron-pack`
+or
+`yarn electron-pack`
 
 The app is output to the dist folder in the root of the project. Depending on how you set up the build you can either run the EXE under dist or the one under win-unpacked if you want to quickly test.
 
