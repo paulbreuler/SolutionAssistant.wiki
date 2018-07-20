@@ -1,6 +1,6 @@
 Welcome to the Solution Assistant wiki!
 
-if you get an error while building for development or production you likely don't have yarn installed. Run `npm i yarn -g` to install yarn globally. Check out the [Yarn's website](https://yarnpkg.com/en/) for more info.
+If you get an error while building for development or production you likely don't have yarn installed. Run `npm i yarn -g` to install yarn globally. Check out the [Yarn's website](https://yarnpkg.com/en/) for more info.
 
 # Development Build
 You can run the development build with the following command.
